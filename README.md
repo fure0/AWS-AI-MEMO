@@ -18,6 +18,7 @@
 - [ComputingSpec](Coupute/ComputingSpec.md)
 - [Resource 모니터링 로그보는 방법](ETC/Resource%20모니터링%20로그보는%20방법.md)
 - [AWF WAF 룰](WAF/AWF%20WAF%20룰.md)
+- [묶음단위](ETC/묶음단위.md)
 
 ---
 
@@ -41,6 +42,7 @@
 
 ### ETC
 - [Resource 모니터링 로그보는 방법](ETC/Resource%20모니터링%20로그보는%20방법.md)
+- [묶음단위](ETC/묶음단위.md)
 - [async await vs lambda](ETC/async%20await%20vs%20lambda.md)
 
 ### LoadBalancer
