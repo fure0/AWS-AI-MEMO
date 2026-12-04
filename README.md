@@ -43,6 +43,7 @@
 ### ETC
 - [Resource 모니터링 로그보는 방법](ETC/Resource%20모니터링%20로그보는%20방법.md)
 - [묶음단위](ETC/묶음단위.md)
+- [인프라 4C 모델](ETC/인프라4c모델.md)
 - [async await vs lambda](ETC/async%20await%20vs%20lambda.md)
 
 ### LoadBalancer
@@ -62,6 +63,7 @@
 
 ### Security
 - [Resource 별 권한 부여](Security/Resource%20별%20권한%20부여.md)
+- [Actions 정리](Security/Actions%20정리.md)
 - [Security Group IB OB 통신 규칙 정리](Security/Security%20Group%20IB%20OB%20통신%20규칙%20정리.md)
 
 ### Terraform
